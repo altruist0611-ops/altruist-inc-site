@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株式会社アルツリスト</title>
+<meta name="claude:search" content="株式会社アルツリストの会社ホームページの試作です。訪問介護・障害福祉サービスの事業所、福祉事業所向けの情報発信、全国の福祉事業所を調べるサイトの3つの事業を紹介し、それぞれへのリンクと、企業理念・経営方針・行動指針、代表あいさつ、会社概要、お問い合わせ先を載せています。白と青を基調に、Aの形のロゴマークを大きく見せた、すっきりした企業サイトです。">
+<link rel="icon" href="mark.png">
+<meta name="description" content="株式会社アルツリストは、兵庫県尼崎市で訪問介護・障害福祉サービスの事業所を運営し、福祉事業所向けの情報発信と、全国の福祉事業所を調べるサイトの運営を行っています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a2b);--soft:light-dark(#eef5fc,#12263d);--ink:light-dark(#14263a,#e8f0f8);--sub:light-dark(#4d6075,#a9bccf);--blue:light-dark(#1f6fc4,#6fb2f2);--deep:#0f3d70;--line:light-dark(#d6e3f0,#244060)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.3;margin:0 0 28px;font-weight:700}
+section{padding:72px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #d6e3f0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;min-height:68px;flex-wrap:wrap;padding-block:8px}
+.logo{display:block;line-height:0}
+.logo img{height:40px;width:auto}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#4d6075;text-decoration:none;font-size:15px;padding:10px 0}
+nav a:hover{color:#1f6fc4}
+@media(max-width:600px){.logo img{height:32px}nav{gap:16px}}
+</style>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top"><img src="logo.png" alt="株式会社アルツリスト Altruist Co., Ltd." width="1200" height="202"></a>
+  <nav><a href="#philosophy">理念</a><a href="#greeting">代表あいさつ</a><a href="#business">事業紹介</a><a href="#company">会社概要</a><a href="#contact">お問い合わせ</a></nav>
+ </div>
+</header>
+
+<style>
+.hero{background:#eef5fc;color:#0f3d70;padding:88px 0 96px;border-bottom:6px solid #1f6fc4}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .eyebrow{font-size:15px;color:#1f6fc4;font-weight:700;margin:0 0 12px}
+.hero h1{font-size:clamp(40px,7vw,64px);line-height:1.15;margin:0 0 20px;font-weight:700;letter-spacing:.06em}
+.hero p{font-size:17px;max-width:34em;margin:0;color:#14263a}
+.hero p.lead{font-size:clamp(18px,2.6vw,23px);font-weight:500;color:#0f3d70;margin-bottom:20px}
+.hero .mark{justify-self:center;width:min(300px,100%)}
+.hero .mark img{width:100%;height:auto}
+@media(max-width:760px){.hero{padding:56px 0 64px}.hero .wrap{grid-template-columns:1fr}.hero .mark{order:-1;width:140px;justify-self:start}}
+</style>
+<div class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">企業理念</p>
+   <h1>自利利他円満</h1>
+   <p class="lead">人のために尽くすことが、<br>私たちの成長と幸せにつながる。</p>
+   <p>株式会社アルツリストは、兵庫県尼崎市で訪問介護・障害福祉サービスの事業所を運営しています。あわせて、福祉事業所の運営に役立つ情報の発信と、全国の福祉事業所を調べられるサイトの運営を行っています。</p>
+  </div>
+  <div class="mark"><img src="mark.png" alt="" width="400" height="319"></div>
+ </div>
+</div>
+
+<style>
+.name{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:center;margin-bottom:56px}
+.name .word{font-size:clamp(36px,7vw,64px);font-weight:700;color:var(--blue);line-height:1.1}
+.name .word small{display:block;font-size:16px;color:var(--sub);font-weight:500;margin-top:8px}
+.name p{margin:0 0 12px}
+.policy{list-style:none;margin:0 0 56px;padding:0;display:grid;gap:12px}
+.policy li{background:var(--soft);border-radius:12px;padding:16px 20px;font-weight:500}
+.ritsu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.ritsu div{border:1px solid var(--line);border-radius:16px;padding:24px}
+.ritsu b{display:block;font-size:40px;line-height:1.2;color:var(--blue);margin-bottom:8px}
+.ritsu p{margin:0;color:var(--sub);font-size:15px}
+h3.sub{font-size:20px;margin:0 0 16px}
+.note{margin:20px 0 0;color:var(--sub);font-size:15px}
+@media(max-width:700px){.name{grid-template-columns:1fr;gap:12px}}
+</style>
+<section id="philosophy">
+ <div class="wrap">
+  <h2>理念</h2>
+  <div class="name">
+   <div class="word">Altruist<small>社名の由来：英語で「利他主義者」</small></div>
+   <div>
+    <p>「利他の精神」は、福祉において欠かすことのできない大切な心構えです。</p>
+    <p>社員一人ひとりがこの心構えを持つことで、お客様の生活の質の向上につなげるとともに、社員自身の成長と幸せにもつなげていきたいと考えています。</p>
+   </div>
+  </div>
+  <h3 class="sub">経営方針</h3>
+  <ul class="policy">
+   <li>「今までで一番！」と毎回感じていただけるサービスを目指します。</li>
+   <li>高品質なサービスを提供するために、努力を絶やしません。</li>
+   <li>法令を遵守し、すべての人の尊厳が守られる環境をつくります。</li>
+  </ul>
+  <h3 class="sub">行動指針　3つの「リツ」</h3>
+  <div class="ritsu">
+   <div><b>自律</b><p>上司の指示やルールがなくても、自分の役割と今やるべきことを常に意識して行動できる人になる。</p></div>
+   <div><b>自立</b><p>周囲の助けがなくても、自分の経験や知識から最適解を導き出し、根拠と自信を持って行動できる人になる。</p></div>
+   <div><b>自率</b><p>自分が先頭に立ってチームを率いる意識を持ち、失敗を恐れずに積極的に仕事に取り組む人になる。</p></div>
+  </div>
+  <p class="note">3つの「リツ」を心に留め、ともに成長していきます。</p>
+ </div>
+</section>
+
+<style>
+#greeting{background:var(--soft)}
+.greet{max-width:760px}
+.greet p{margin:0 0 18px}
+.greet .sign{text-align:right;margin-top:28px;font-weight:700}
+.greet .sign small{display:block;font-weight:400;color:var(--sub);font-size:14px}
+</style>
+<section id="greeting">
+ <div class="wrap">
+  <h2>代表あいさつ</h2>
+  <div class="greet">
+   <p>株式会社アルツリストのホームページをご覧いただき、ありがとうございます。代表取締役の有田浩平です。</p>
+   <p>私は医療法人で働くなかで、医療・福祉の仕事に長く携わりたいと考えるようになり、社会福祉士の資格を取得しました。その後、高齢者施設の運営や、訪問介護・訪問看護事業所の立ち上げと運営に携わりました。2023年からは行政書士として、障害福祉事業所の開業や運営のお手伝いをしています。</p>
+   <p>施設の運営や行政書士の仕事を通じて、住み慣れた自宅で暮らし続けたいと願う方や、そのご家族の声を数多く聞いてきました。一方で、その思いに応えられる訪問系のサービスが、地域でまだ足りていないことも感じていました。「自分の手で、地域の暮らしを支える事業所をつくりたい」。その思いから、2024年10月に「ケアステーションあむおる」を開設しました。</p>
+   <p>社名の「アルツリスト（Altruist）」は、英語で「利他主義者」という意味です。人のために尽くすことが、私たち自身の成長と幸せにもつながる。この「自利利他円満」の考え方を大切に、ご利用者様とご家族、地域の皆様に信頼していただける会社を目指してまいります。</p>
+   <p class="sign">株式会社アルツリスト　代表取締役　有田 浩平<small>社会福祉士・行政書士</small></p>
+  </div>
+ </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.card .tag{font-size:13px;color:var(--blue);font-weight:700}
+.card h3{font-size:22px;margin:0;line-height:1.4}
+.card p{margin:0;color:var(--sub);font-size:15px;flex:1}
+.card a.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:0 20px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:15px;align-self:flex-start}
+.card a.go:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+</style>
+<section id="business">
+ <div class="wrap">
+  <h2>事業紹介</h2>
+  <div class="cards">
+   <div class="card">
+    <span class="tag">訪問介護・障害福祉サービス</span>
+    <h3>ケアステーションあむおる</h3>
+    <p>尼崎市で、介護保険の訪問介護、障害福祉サービスの居宅介護・重度訪問介護、移動支援を提供しています。小規模な事業所ならではの、細やかで柔軟な対応を大切にしています。</p>
+    <a class="go" href="https://care-amor.site/">サイトを見る</a>
+   </div>
+   <div class="card">
+    <span class="tag">福祉事業所向けの情報発信</span>
+    <h3>ふくしノート</h3>
+    <p>障害福祉・介護の事業所を開業・運営する方に向けて、指定申請や運営指導、加算などの実務情報を発信しています。法定研修の資料なども提供しています。</p>
+    <a class="go" href="https://fukushi-note.com/">サイトを見る</a>
+   </div>
+   <div class="card">
+    <span class="tag">福祉事業所の情報サイト</span>
+    <h3>ふくし事業所リサーチ</h3>
+    <p>全国の障害福祉・介護の事業所の数や、市区町村ごとの指定申請の窓口・期限を調べられるサイトです。開業の検討や地域の情報収集にご活用ください。</p>
+    <a class="go" href="https://fukushi-jigyosho.com/">サイトを見る</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+#company{background:var(--soft)}
+#philosophy{padding-top:72px}
+dl.info{display:grid;grid-template-columns:9em minmax(0,1fr);margin:0;border-top:1px solid var(--line);background:var(--bg);border-radius:12px;overflow:hidden}
+dl.info dt,dl.info dd{margin:0;padding:16px 20px;border-bottom:1px solid var(--line)}
+dl.info dt{font-weight:700;background:color-mix(in srgb,var(--blue) 8%,var(--bg))}
+@media(max-width:600px){dl.info{grid-template-columns:1fr}dl.info dt{border-bottom:0;padding-bottom:4px}dl.info dd{padding-top:4px}}
+dd ul{margin:0;padding-left:1.2em}
+</style>
+<section id="company">
+ <div class="wrap">
+  <h2>会社概要</h2>
+  <dl class="info">
+   <dt>商号</dt><dd>株式会社アルツリスト</dd>
+   <dt>代表者</dt><dd>代表取締役　有田 浩平</dd>
+   <dt>所在地</dt><dd>〒661-0044<br>兵庫県尼崎市武庫町4丁目7-20 メゾンクレール105号</dd>
+   <dt>設立</dt><dd>2024年6月11日</dd>
+   <dt>資本金</dt><dd>500万円</dd>
+   <dt>電話</dt><dd>06-6480-8825（平日 9:00〜18:00）</dd>
+   <dt>FAX</dt><dd>06-6480-8835</dd>
+   <dt>事業内容</dt><dd><ul>
+    <li>介護保険法に基づく訪問介護・訪問型サービス</li>
+    <li>障害者総合支援法に基づく居宅介護・重度訪問介護</li>
+    <li>地域生活支援事業（移動支援）</li>
+    <li>福祉事業所向けの情報発信、研修資料の制作・販売</li>
+    <li>福祉事業所情報サイトの運営</li>
+   </ul></dd>
+  </dl>
+ </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.contact div{border:1px solid var(--line);border-radius:16px;padding:24px}
+.contact b{display:block;font-size:14px;color:var(--sub);font-weight:500}
+.contact .big{font-size:24px;font-weight:700;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+</style>
+<section id="contact">
+ <div class="wrap">
+  <h2>お問い合わせ</h2>
+  <div class="contact">
+   <div><b>お電話（平日 9:00〜18:00）</b><a class="big" href="tel:0664808825">06-6480-8825</a></div>
+   <div><b>メール</b><a class="big" href="mailto:altruist.0611@gmail.com">altruist.0611@gmail.com</a></div>
+  </div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#d9e6f3;padding:36px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff}
+footer nav{gap:16px}
+</style>
+<footer>
+ <div class="wrap">
+  <div>© 2026 株式会社アルツリスト</div>
+  <nav><a href="https://care-amor.site/">ケアステーションあむおる</a><a href="https://fukushi-note.com/">ふくしノート</a><a href="https://fukushi-jigyosho.com/">ふくし事業所リサーチ</a><a href="privacy.html">プライバシーポリシー</a></nav>
+ </div>
+</footer>
+
+</body>
+</html>
